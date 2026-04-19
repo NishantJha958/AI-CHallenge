@@ -51,7 +51,7 @@
             alert: [],
             channelChange: []
         },
-        geminiApiKey: '',
+        geminiApiKey: 'AIzaSyAmLpeaUyG1xRLz8kTFoiuKY2lLM0hlQa8',
         webcamStream: null,
         webcamInterval: null,
         detectionActive: false,
